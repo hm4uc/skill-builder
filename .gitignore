@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+
+# Android generated files
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin
+*.class
+*.kotlin_module
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+secrets.properties
+*.env
+.env*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

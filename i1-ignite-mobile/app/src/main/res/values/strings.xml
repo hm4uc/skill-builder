@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AITutor</string>
+    <string name="google_web_client_id">719769200848-85cd525lb8f0qt0qjulv593d4a0jv44n.apps.googleusercontent.com</string>
+    <string name="select_theme">Chọn giao diện</string>
+    <string name="light_mode">Giao diện sáng</string>
+    <string name="dark_mode">Giao diện tối</string>
+    <string name="cancel">Hủy</string>
+    <string name="apply">Xác nhận</string>
+</resources>
